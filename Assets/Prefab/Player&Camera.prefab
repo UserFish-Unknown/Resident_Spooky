@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e6f97e0c4b5e5a40b5239eb199eefab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 7
+  moveSpeed: 5
   groundDrag: 5
   playerHeight: 2
   whatIsGround:
