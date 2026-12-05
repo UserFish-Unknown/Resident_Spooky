@@ -2,24 +2,34 @@ using UnityEngine;
 
 public class CheckLocation : MonoBehaviour
 {   
-    public GameObject player;
+    public Rigidbody player;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
+        Vector3 localSpawnPosition;
         if (GameManager.SceneCounter % 4 == 2)
         {
-            player.transform.position = new Vector3(-71.89f, 0.06f, 3.46f);
+            localSpawnPosition = new Vector3(-1f, 1f, -0.17f);
         }
         else if (GameManager.SceneCounter % 4 == 0)
         {
-            player.transform.position = new Vector3(68.61f, 0.06f, 2.65f);
+            localSpawnPosition = new Vector3(143f, 1f, -0.17f);
         }
+        else
+        {
+            return;
+        }
+
+        Transform playerParent = player.transform.parent;
+        Vector3 worldSpawnPosition;
+        if (playerParent != null)
+        {
+            worldSpawnPosition = playerParent.TransformPoint(localSpawnPosition);
+        }
+        else
+        {
+            worldSpawnPosition = localSpawnPosition;
+        }
+        player.position = worldSpawnPosition;
     }
 }

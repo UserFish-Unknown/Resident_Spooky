@@ -11,7 +11,7 @@ public class Footsteps : MonoBehaviour
     void Start()
     {
         audio1.transform.position = player.transform.position - player.transform.forward * 2f;       
-        if (GameManager.SceneCounter % 4 == 0)
+        if (GameManager.SceneCounter == 12)
         {
             StartCoroutine(PlayAfterRandomDelay());
         } else
@@ -24,7 +24,7 @@ public class Footsteps : MonoBehaviour
     {
         yield return new WaitForSeconds(Random.Range(5f, 10f)); // Wait for a random delay between 5 and 10 seconds
 
-        if (GameManager.SceneCounter % 4 == 0)
+        if (GameManager.SceneCounter == 12)
         {
             audio1.Play();
         }
