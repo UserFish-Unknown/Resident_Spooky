@@ -8061,6 +8061,9 @@ MonoBehaviour:
   audio1: {fileID: 59523330}
   audio2: {fileID: 1457958882}
   audio3: {fileID: 1816604775}
+  audio4: {fileID: 334038871}
+  audio5: {fileID: 1750784471}
+  audio6: {fileID: 474616269}
 --- !u!114 &537732381
 MonoBehaviour:
   m_ObjectHideFlags: 0

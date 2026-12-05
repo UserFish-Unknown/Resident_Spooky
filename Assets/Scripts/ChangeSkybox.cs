@@ -12,6 +12,9 @@ public class ChangeSkybox : MonoBehaviour
     public AudioSource audio1;
     public AudioSource audio2;
     public AudioSource audio3;
+    public AudioSource audio4;
+    public AudioSource audio5;
+    public AudioSource audio6;
 
     void Start()
     {
@@ -42,6 +45,14 @@ public class ChangeSkybox : MonoBehaviour
                 lamppostParent.transform.GetChild(7).GetComponent<LightFlicker>().enabled = false;
                 lamppostParent.transform.GetChild(9).GetComponent<LightFlicker>().enabled = false;
             }
+
+            if (GameManager.SceneCounter == 20)
+            {
+                audio3.Stop();
+                audio4.Stop();
+                audio5.Stop();
+                audio6.Stop();
+            }
         }
         else
         {
@@ -50,18 +61,20 @@ public class ChangeSkybox : MonoBehaviour
             RenderSettings.skybox = daySkybox;
             directionalLight.enabled = true;
             lamppostParent.SetActive(false);
-            audio1.Play();
-            audio2.Play();
             audio3.Stop();
             // sets specific NPCs to active based on the scene counter
             if (GameManager.SceneCounter == 2) // first day
             {
+                audio1.Stop();
+                audio2.Play();
                 NPCParent.transform.GetChild(6).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(5).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(7).gameObject.SetActive(true);
             }
             else if (GameManager.SceneCounter == 6) // second day
             {
+                audio1.Play();
+                audio2.Play();
                 NPCParent.transform.GetChild(0).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(1).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(2).gameObject.SetActive(true);
@@ -71,6 +84,8 @@ public class ChangeSkybox : MonoBehaviour
             }
             else if (GameManager.SceneCounter == 10) // third day
             {
+                audio1.Play();
+                audio2.Play();
                 NPCParent.transform.GetChild(6).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(0).gameObject.SetActive(true);
                 NPCParent.transform.GetChild(1).gameObject.SetActive(true);
@@ -81,7 +96,17 @@ public class ChangeSkybox : MonoBehaviour
             }
             else if (GameManager.SceneCounter == 14) // fourth day
             {
+                audio1.Stop();
+                audio2.Play();
                 NPCParent.transform.GetChild(7).gameObject.SetActive(true);
+            }
+            else if (GameManager.SceneCounter == 18) // fifth day
+            {
+                audio1.Stop();
+                audio2.Stop();
+                audio4.Stop();
+                audio5.Stop();
+                audio6.Stop();
             }
         }
     }
