@@ -21,10 +21,14 @@ public class PlayerMovement : MonoBehaviour
 
     Rigidbody rb; // Reference to the player's Rigidbody component
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public AudioSource footsteps; // Reference to the AudioSource component for playing footstep sounds
+
+    private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        if (footsteps == null) {
+            footsteps = GetComponentInChildren<AudioSource>();
+        }
     }
 
     // Update is called once per frame
@@ -70,6 +74,17 @@ public class PlayerMovement : MonoBehaviour
 
         // Apply the calculated movement direction to the Rigidbody's velocity
         rb.AddForce(moveDirection.normalized * moveSpeed * 10f, ForceMode.Force);
+
+        // plays footsteps when the player is moving and grounded
+        if (grounded && moveDirection.sqrMagnitude > 0.01f)
+        {
+            if (!footsteps.isPlaying)
+                footsteps.Play();
+        }
+        else if (footsteps.isPlaying)
+        {
+            footsteps.Stop();
+        }
     }
     
 }
