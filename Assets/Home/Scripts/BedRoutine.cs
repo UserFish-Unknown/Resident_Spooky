@@ -2,20 +2,27 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 [DefaultExecutionOrder(-100)]
 public class BedRoutine : MonoBehaviour
 {
-    [Header("Markers (empty objects)")]
-    public Transform bedPoint;
-    public Transform standPoint;     // open floor beside the bed: where you end up standing
-    public Transform lyingView;      // where your EYES are when lying in bed
-    public Transform faceTarget;     // optional: you face this when standing (default: world origin)
+    public enum StartMode { Auto, ForceMorning, ForceEvening }
 
-    [Header("Sound")]
+    [Header("Markers (empty objects)")]
+    public Transform bedPoint;        // on the mattress
+    public Transform standPoint;      // open floor beside the bed
+    public Transform lyingView;       // where your EYES are when lying in bed
+    public Transform arrivalPoint;    // just inside the front door (used when coming home)
+    public Transform faceTarget;      // optional: what you face after standing up
+
+    [Header("Voice and sound")]
+    public AudioClip[] wakeVoices;    // one per day (Day 1 = first slot)
+    public AudioClip snoreClip;
     public AudioClip shatterClip;
-    public Transform soundPosition;
+    public Transform soundPosition;   // where the crash comes from (the window)
     [Range(0f, 1f)] public float volume = 1f;
+    public int[] eventNights = { 1 }; // nights with snoring + glass
 
     [Header("Behaviour")]
     public float sleepRange = 3f;
@@ -28,8 +35,16 @@ public class BedRoutine : MonoBehaviour
     public Vector3 lyingCamEuler = new Vector3(-75f, 0f, 0f);
     public float lyingEyeHeight = 0.4f;   // only used if Lying View is empty
 
+    [Header("Testing (applies on the first load of a Play session only)")]
+    public StartMode startMode = StartMode.Auto;
+    public int debugDay = 0;              // 0 = ignore
+
     enum State { Waking, LyingWaiting, Standing, Busy, Asleep }
     State state = State.Waking;
+
+    static bool debugUsed;
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetStatics() { debugUsed = false; }
 
     Transform root;
     Camera cam;
@@ -81,6 +96,15 @@ public class BedRoutine : MonoBehaviour
         rendererWas = new bool[bodyRenderers.Length];
         for (int i = 0; i < bodyRenderers.Length; i++) rendererWas[i] = bodyRenderers[i].enabled;
 
+        StoryState.HomeSceneName = gameObject.scene.name;
+        if (!debugUsed)
+        {
+            debugUsed = true;
+            if (debugDay > 0) StoryState.Day = Mathf.Clamp(debugDay, 1, StoryState.MaxDay);
+            if (startMode == StartMode.ForceMorning) StoryState.LeftHomeToday = false;
+            if (startMode == StartMode.ForceEvening) StoryState.LeftHomeToday = true;
+        }
+
         if (lyingView != null) { lyingEye = lyingView.position; lyingYaw = lyingView.eulerAngles.y; }
         else { lyingEye = bedPoint.position + Vector3.up * lyingEyeHeight; lyingYaw = bedPoint.eulerAngles.y; }
         lyingRot = Quaternion.Euler(lyingCamEuler.x, lyingYaw, lyingCamEuler.z);
@@ -102,22 +126,31 @@ public class BedRoutine : MonoBehaviour
             }
         }
 
-        Debug.Log("BedRoutine OK: root=" + root.name + " camera=" + cam.name +
-                  " controller=" + (controller != null) + " capsule=" + (capsule != null) +
-                  " pausedScripts=" + frozen.Count);
+        bool evening = StoryState.Phase == DayPhase.Evening;
+        Debug.Log("BedRoutine: Day " + StoryState.Day +
+                  (evening ? " EVENING (arriving home)" : " MORNING (waking up)") + " | player=" + root.name);
 
         Freeze();
 
-        // Put the BODY once, standing on the real floor, facing the room
-        standFeet = GroundAt(standPoint.position) + Vector3.up * 0.02f;
-        PlaceFeet(standFeet, standYaw);
-        Physics.SyncTransforms();
-
-        // Detach ONLY the camera and put it in bed
-        DetachCamera();
-        cam.transform.SetPositionAndRotation(lyingEye, lyingRot);
-
-        StartCoroutine(WakeIntro());
+        if (evening)
+        {
+            Vector3 spawn = arrivalPoint != null ? arrivalPoint.position : standPoint.position;
+            float yaw = arrivalPoint != null ? arrivalPoint.eulerAngles.y : standYaw;
+            if (arrivalPoint == null) Debug.LogWarning("BedRoutine: no Arrival Point assigned, using Stand Point.", this);
+            standFeet = GroundAt(spawn) + Vector3.up * 0.02f;
+            PlaceFeet(standFeet, yaw);
+            Physics.SyncTransforms();
+            StartCoroutine(EveningIntro());
+        }
+        else
+        {
+            standFeet = GroundAt(standPoint.position) + Vector3.up * 0.02f;
+            PlaceFeet(standFeet, standYaw);
+            Physics.SyncTransforms();
+            DetachCamera();
+            cam.transform.SetPositionAndRotation(lyingEye, lyingRot);
+            StartCoroutine(WakeIntro());
+        }
     }
 
     // ---------- camera detach / reattach ----------
@@ -203,21 +236,40 @@ public class BedRoutine : MonoBehaviour
         else if (state == State.Standing)
         {
             Vector3 d = FeetWorld() - bedPoint.position; d.y = 0f;
-            bool near = sleepEnabled && d.magnitude <= sleepRange;
-            hintText = near ? "Press E to lie down" : "";
-            if (Input.GetKeyDown(sleepKey))
-                Debug.Log("E pressed. near=" + near + " distance=" + d.magnitude.ToString("F2"));
-            if (near && Input.GetKeyDown(sleepKey)) StartCoroutine(LieDown());
+            bool near = d.magnitude <= sleepRange;
+            bool canSleep = sleepEnabled
+                         && StoryState.Phase == DayPhase.Evening
+                         && StoryState.Day < StoryState.MaxDay
+                         && TaskManager.AllDone(DayPhase.Evening);
+            hintText = (near && canSleep) ? "Press E to sleep" : "";
+            if (near && canSleep && Input.GetKeyDown(sleepKey)) StartCoroutine(LieDown());
         }
     }
 
     IEnumerator WakeIntro()
     {
         state = State.Waking;
-        yield return Settle();                 // body settles onto the floor while hidden and paused
+        yield return Settle();
         yield return new WaitForSeconds(1f);
+
+        int i = StoryState.Day - 1;
+        if (wakeVoices != null && i >= 0 && i < wakeVoices.Length && wakeVoices[i] != null)
+        {
+            AudioSource.PlayClipAtPoint(wakeVoices[i], cam.transform.position, volume);
+            yield return new WaitForSeconds(wakeVoices[i].length + 0.5f);
+        }
+
         yield return Fade(0f, 2.5f);
         state = State.LyingWaiting;
+    }
+
+    IEnumerator EveningIntro()
+    {
+        state = State.Waking;
+        yield return Settle();
+        Unfreeze();
+        state = State.Standing;
+        yield return Fade(0f, 1.5f);
     }
 
     IEnumerator Settle()
@@ -225,7 +277,7 @@ public class BedRoutine : MonoBehaviour
         if (controller == null) yield break;
         Physics.SyncTransforms();
         controller.enabled = true;
-        for (int i = 0; i < 30; i++)
+        for (int n = 0; n < 30; n++)
         {
             controller.Move(Vector3.down * 0.05f);
             if (controller.isGrounded) break;
@@ -239,7 +291,6 @@ public class BedRoutine : MonoBehaviour
         state = State.Busy;
         hintText = "";
 
-        // The camera's own original pose = exactly where the player's eyes belong
         Vector3 endPos = camParent != null ? camParent.TransformPoint(camLocalPos) : camLocalPos;
         Quaternion endRot = camParent != null ? camParent.rotation * camLocalRot : camLocalRot;
 
@@ -247,7 +298,6 @@ public class BedRoutine : MonoBehaviour
 
         ReattachCamera();
         Unfreeze();
-        Debug.Log("Stand done. feet=" + FeetWorld().ToString("F2") + " eye=" + cam.transform.position.ToString("F2"));
         state = State.Standing;
         StartCoroutine(AnchorGuard(standFeet));
     }
@@ -260,16 +310,34 @@ public class BedRoutine : MonoBehaviour
         DetachCamera();
 
         yield return MoveCam(cam.transform.position, cam.transform.rotation, lyingEye, lyingRot, 2f, 1f);
-
         yield return new WaitForSeconds(0.5f);
         yield return Fade(1f, 3f);
-        yield return new WaitForSeconds(1.5f);
 
-        PlayShatter();
-        yield return new WaitForSeconds(4f);
+        bool eventNight = eventNights != null && System.Array.IndexOf(eventNights, StoryState.Day) >= 0;
+        if (eventNight)
+        {
+            if (snoreClip != null)
+            {
+                AudioSource.PlayClipAtPoint(snoreClip, cam.transform.position, volume);
+                yield return new WaitForSeconds(Mathf.Min(snoreClip.length, 8f));
+            }
+            else yield return new WaitForSeconds(1.5f);
+
+            PlayShatter();
+            yield return new WaitForSeconds(4f);
+        }
+        else
+        {
+            yield return new WaitForSeconds(2f);
+        }
 
         state = State.Asleep;
         onSleepEnd.Invoke();
+
+        StoryState.NextDay();
+        int idx = gameObject.scene.buildIndex;
+        if (idx >= 0) SceneManager.LoadScene(idx);
+        else SceneManager.LoadScene(gameObject.scene.name);
     }
 
     // Moves ONLY the camera, along one smooth path
@@ -285,7 +353,6 @@ public class BedRoutine : MonoBehaviour
         cam.transform.SetPositionAndRotation(p1, r1);
     }
 
-    // If a shared script moves the player right after handoff, put them back
     IEnumerator AnchorGuard(Vector3 target)
     {
         float end = Time.time + 0.7f;
@@ -308,6 +375,7 @@ public class BedRoutine : MonoBehaviour
     // ---------- freeze / sound / fade ----------
     void Freeze()
     {
+        TaskManager.Busy = true;
         foreach (var m in frozen) if (m != null) m.enabled = false;
         if (controller != null) controller.enabled = false;
         if (rb != null) { rbWasKinematic = rb.isKinematic; rb.isKinematic = true; }
@@ -319,6 +387,7 @@ public class BedRoutine : MonoBehaviour
         if (controller != null) controller.enabled = true;
         if (rb != null) rb.isKinematic = rbWasKinematic;
         foreach (var m in frozen) if (m != null) m.enabled = true;
+        TaskManager.Busy = false;
     }
 
     void PlayShatter()
@@ -352,13 +421,13 @@ public class BedRoutine : MonoBehaviour
     {
         if (bedPoint != null) { Gizmos.color = Color.green; Gizmos.DrawWireSphere(bedPoint.position, 0.2f); }
         if (standPoint != null) { Gizmos.color = Color.yellow; Gizmos.DrawWireSphere(standPoint.position, 0.2f); }
+        if (arrivalPoint != null) { Gizmos.color = Color.blue; Gizmos.DrawWireSphere(arrivalPoint.position, 0.2f); Gizmos.DrawRay(arrivalPoint.position, arrivalPoint.forward * 0.6f); }
         if (lyingView != null)
         {
             Gizmos.color = Color.magenta;
             Gizmos.DrawWireSphere(lyingView.position, 0.15f);
             Gizmos.DrawRay(lyingView.position, lyingView.forward * 0.5f);
         }
-        if (faceTarget != null) { Gizmos.color = Color.white; Gizmos.DrawWireSphere(faceTarget.position, 0.15f); }
     }
 
     void OnDrawGizmosSelected()
