@@ -16617,7 +16617,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 22599cadad2ab49f9a30a817338ea879, type: 2}
+  - {fileID: 2100000, guid: d95c24b4af3cc48048bd7e40a7ec1a35, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -19162,7 +19162,7 @@ GameObject:
   - component: {fileID: 3008528254401860178}
   - component: {fileID: 3648094916980089502}
   - component: {fileID: 1030437454}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.019
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19326,7 +19326,7 @@ GameObject:
   - component: {fileID: 2728422280367837179}
   - component: {fileID: 8538470834455904859}
   - component: {fileID: 1695324938}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.054
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19831,7 +19831,7 @@ GameObject:
   - component: {fileID: 916324114419834111}
   - component: {fileID: 3869929427101550652}
   - component: {fileID: 4091675}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.010
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20020,7 +20020,7 @@ GameObject:
   - component: {fileID: 1473085343459690622}
   - component: {fileID: 5541685754353010382}
   - component: {fileID: 254430492}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.058
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20096,7 +20096,7 @@ GameObject:
   - component: {fileID: 3582532995658978796}
   - component: {fileID: 7961100114018222585}
   - component: {fileID: 878328606}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.006
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20384,7 +20384,7 @@ GameObject:
   - component: {fileID: 4356698353675747158}
   - component: {fileID: 626938585933606108}
   - component: {fileID: 738743259}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.006
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20540,7 +20540,7 @@ GameObject:
   - component: {fileID: 2796423510783785364}
   - component: {fileID: 2047652476033329290}
   - component: {fileID: 633080607}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.052
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20741,7 +20741,7 @@ GameObject:
   - component: {fileID: 1198852585231078035}
   - component: {fileID: 5048881920208861787}
   - component: {fileID: 369881253}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.042
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20775,7 +20775,7 @@ GameObject:
   - component: {fileID: 6855718557928214330}
   - component: {fileID: 2345372712572408971}
   - component: {fileID: 2122412684}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20794,7 +20794,7 @@ GameObject:
   - component: {fileID: 5233065881884407543}
   - component: {fileID: 4047764598607795196}
   - component: {fileID: 222918659}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.042
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20813,7 +20813,7 @@ GameObject:
   - component: {fileID: 2239254156422404363}
   - component: {fileID: 4578094163283563550}
   - component: {fileID: 1853987219}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.039
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20832,7 +20832,7 @@ GameObject:
   - component: {fileID: 6651393773336728419}
   - component: {fileID: 2692288421098518311}
   - component: {fileID: 966408899}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.023
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21022,7 +21022,7 @@ GameObject:
   - component: {fileID: 3698898326584489158}
   - component: {fileID: 1757707211309802517}
   - component: {fileID: 1380809469}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.075
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21506,7 +21506,7 @@ GameObject:
   - component: {fileID: 194763111031227008}
   - component: {fileID: 3319301632022456510}
   - component: {fileID: 1541134030}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.083
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21525,7 +21525,7 @@ GameObject:
   - component: {fileID: 7348282422313389468}
   - component: {fileID: 1165740188652782824}
   - component: {fileID: 1068611381}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.021
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21729,7 +21729,7 @@ GameObject:
   - component: {fileID: 774257049513927535}
   - component: {fileID: 5934805357966881105}
   - component: {fileID: 1106644776}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.031
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22026,7 +22026,7 @@ GameObject:
   - component: {fileID: 8879894148842557754}
   - component: {fileID: 370794462145407018}
   - component: {fileID: 2090501559}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.067
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22223,7 +22223,7 @@ GameObject:
   - component: {fileID: 8646074848467731230}
   - component: {fileID: 8710077253018188647}
   - component: {fileID: 737501536}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.076
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22265,7 +22265,7 @@ GameObject:
   - component: {fileID: 3873982090050815952}
   - component: {fileID: 2138546011800066577}
   - component: {fileID: 187856015}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.042
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22500,7 +22500,7 @@ GameObject:
   - component: {fileID: 495101480772544974}
   - component: {fileID: 5131515691044924797}
   - component: {fileID: 1092471875}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.073
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22519,7 +22519,7 @@ GameObject:
   - component: {fileID: 6827044865706318048}
   - component: {fileID: 2869037823892801015}
   - component: {fileID: 1460804735}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.011
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22675,7 +22675,7 @@ GameObject:
   - component: {fileID: 2426171265682920832}
   - component: {fileID: 4997439943839750299}
   - component: {fileID: 579060249}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.045
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22709,7 +22709,7 @@ GameObject:
   - component: {fileID: 2497865518493848553}
   - component: {fileID: 1925105142796990721}
   - component: {fileID: 753057030}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Light_Floor_04.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22972,7 +22972,7 @@ GameObject:
   - component: {fileID: 1012248877064790139}
   - component: {fileID: 8994795902956756816}
   - component: {fileID: 459134238}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.020
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23252,7 +23252,7 @@ GameObject:
   - component: {fileID: 58473987391536785}
   - component: {fileID: 1343612031951448944}
   - component: {fileID: 317010945}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.045
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23295,7 +23295,7 @@ GameObject:
   - component: {fileID: 1145940231325744723}
   - component: {fileID: 7715997432292344161}
   - component: {fileID: 1950461517}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.014
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23329,7 +23329,7 @@ GameObject:
   - component: {fileID: 7845150002716025653}
   - component: {fileID: 2186598116545262399}
   - component: {fileID: 577183862}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23379,7 +23379,7 @@ GameObject:
   - component: {fileID: 4685623261525361980}
   - component: {fileID: 8323851558200837745}
   - component: {fileID: 223228731}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.025
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23496,7 +23496,7 @@ GameObject:
   - component: {fileID: 4343530436153644547}
   - component: {fileID: 3809860781872786099}
   - component: {fileID: 1601204947}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.018
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23614,7 +23614,7 @@ GameObject:
   - component: {fileID: 883911338785546390}
   - component: {fileID: 8445596398037097420}
   - component: {fileID: 461279880}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.017
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23902,7 +23902,7 @@ GameObject:
   - component: {fileID: 4576690727178228433}
   - component: {fileID: 5215168497053902728}
   - component: {fileID: 1423528379}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.039
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24221,7 +24221,7 @@ GameObject:
   - component: {fileID: 3149389029144780789}
   - component: {fileID: 6860021573620773364}
   - component: {fileID: 1068517096}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24611,7 +24611,7 @@ GameObject:
   - component: {fileID: 6407924764561774066}
   - component: {fileID: 3195990911344740712}
   - component: {fileID: 185531899}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.050
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24792,7 +24792,7 @@ GameObject:
   - component: {fileID: 258137829848218130}
   - component: {fileID: 4292487496130554481}
   - component: {fileID: 687560599}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.015
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24811,7 +24811,7 @@ GameObject:
   - component: {fileID: 3186444679659673437}
   - component: {fileID: 8229743071991352213}
   - component: {fileID: 317771996}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.033
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24929,7 +24929,7 @@ GameObject:
   - component: {fileID: 6878719701748598635}
   - component: {fileID: 769306990796475012}
   - component: {fileID: 623008302}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.022
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24975,7 +24975,7 @@ GameObject:
   - component: {fileID: 7553344079436126953}
   - component: {fileID: 290133958684205977}
   - component: {fileID: 1283104985}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.038
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24994,7 +24994,7 @@ GameObject:
   - component: {fileID: 8288610462246563895}
   - component: {fileID: 5756702397786915094}
   - component: {fileID: 220438619}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.031
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25187,7 +25187,7 @@ GameObject:
   - component: {fileID: 8229725603374241848}
   - component: {fileID: 6548529385098600729}
   - component: {fileID: 26361108}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.009
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25421,7 +25421,7 @@ GameObject:
   - component: {fileID: 1704391684988751800}
   - component: {fileID: 5282399876716859730}
   - component: {fileID: 1681167926}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.016
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25527,7 +25527,7 @@ GameObject:
   - component: {fileID: 3236371590142689675}
   - component: {fileID: 5641743153237594306}
   - component: {fileID: 1207849566}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.054
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25595,7 +25595,7 @@ GameObject:
   - component: {fileID: 9182247495227926360}
   - component: {fileID: 7009594473918466830}
   - component: {fileID: 1577446153}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25822,7 +25822,7 @@ GameObject:
   - component: {fileID: 8494360247211897283}
   - component: {fileID: 7395775966312200044}
   - component: {fileID: 2082088560}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.055
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25841,7 +25841,7 @@ GameObject:
   - component: {fileID: 5185847001240856819}
   - component: {fileID: 4805768850497239459}
   - component: {fileID: 1014788550}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.099
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26023,7 +26023,7 @@ GameObject:
   - component: {fileID: 7715820236085369221}
   - component: {fileID: 9206716503968015924}
   - component: {fileID: 266610460}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.032
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26592,7 +26592,7 @@ GameObject:
   - component: {fileID: 7524637848786362095}
   - component: {fileID: 5318385333317537744}
   - component: {fileID: 1576055679}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.034
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26641,7 +26641,7 @@ GameObject:
   - component: {fileID: 6579823794457418347}
   - component: {fileID: 8163209202039874624}
   - component: {fileID: 1991724930}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.027
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26680,7 +26680,7 @@ GameObject:
   - component: {fileID: 918771787146433308}
   - component: {fileID: 9211846753025693909}
   - component: {fileID: 1417320742}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.007
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26824,7 +26824,7 @@ GameObject:
   - component: {fileID: 2667357463183061785}
   - component: {fileID: 2188863125208096498}
   - component: {fileID: 33799195}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.049
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26885,7 +26885,7 @@ GameObject:
   - component: {fileID: 5267355236728676862}
   - component: {fileID: 229456608236628687}
   - component: {fileID: 1890725478}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.046
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27083,7 +27083,7 @@ GameObject:
   - component: {fileID: 7031999644234140225}
   - component: {fileID: 5395840338974039877}
   - component: {fileID: 1648878043}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.035
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27189,7 +27189,7 @@ GameObject:
   - component: {fileID: 5092882259847346095}
   - component: {fileID: 18971967374120355}
   - component: {fileID: 1402342232}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27419,7 +27419,7 @@ Transform:
   m_GameObject: {fileID: 8431699283800848028}
   serializedVersion: 2
   m_LocalRotation: {x: -5.331357e-17, y: 0.99254614, z: 5.331357e-17, w: -0.121869445}
-  m_LocalPosition: {x: -3.4699724, y: 1.0469999, z: -4.8599997}
+  m_LocalPosition: {x: -3.4699724, y: 0.916, z: -4.8599997}
   m_LocalScale: {x: 0.99999994, y: 1, z: 0.99999994}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27461,7 +27461,7 @@ GameObject:
   - component: {fileID: 6631106833116093341}
   - component: {fileID: 304831871009614816}
   - component: {fileID: 30459244}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.051
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28092,7 +28092,7 @@ GameObject:
   - component: {fileID: 2592753037296589179}
   - component: {fileID: 7556841621775139370}
   - component: {fileID: 1029269365}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.066
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28138,7 +28138,7 @@ GameObject:
   - component: {fileID: 6303515967991633463}
   - component: {fileID: 5423183020614505197}
   - component: {fileID: 1378187946}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.043
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28257,7 +28257,7 @@ GameObject:
   - component: {fileID: 7742942931056301575}
   - component: {fileID: 6093117498117416566}
   - component: {fileID: 655397914}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.021
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28488,7 +28488,7 @@ GameObject:
   - component: {fileID: 259030830840587836}
   - component: {fileID: 8497619223457954358}
   - component: {fileID: 1039123989}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.009
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28507,7 +28507,7 @@ GameObject:
   - component: {fileID: 6082236871372824982}
   - component: {fileID: 3015624689683646182}
   - component: {fileID: 334856797}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.092
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29000,7 +29000,7 @@ GameObject:
   - component: {fileID: 2090112986734517087}
   - component: {fileID: 7063244501259862295}
   - component: {fileID: 709607271}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29231,7 +29231,7 @@ GameObject:
   - component: {fileID: 7698075622139643983}
   - component: {fileID: 6509887035162055244}
   - component: {fileID: 548678299}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.059
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29650,7 +29650,7 @@ GameObject:
   - component: {fileID: 8048874978751663363}
   - component: {fileID: 9032988190041500977}
   - component: {fileID: 1279209356}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.009
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30055,7 +30055,7 @@ GameObject:
   - component: {fileID: 8196603590536937919}
   - component: {fileID: 4130858651656018346}
   - component: {fileID: 1544789191}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.010
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30116,7 +30116,7 @@ GameObject:
   - component: {fileID: 2510243359216967676}
   - component: {fileID: 4354685385934746951}
   - component: {fileID: 1722493261}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.079
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30158,7 +30158,7 @@ GameObject:
   - component: {fileID: 1167775436198506445}
   - component: {fileID: 8411110863187154444}
   - component: {fileID: 149804524}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30314,7 +30314,7 @@ GameObject:
   - component: {fileID: 134674228403716786}
   - component: {fileID: 6578847158490246644}
   - component: {fileID: 1724400832}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.068
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30542,7 +30542,7 @@ GameObject:
   - component: {fileID: 1123376524664867028}
   - component: {fileID: 8428962108762316153}
   - component: {fileID: 1819759299}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.014
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31136,7 +31136,7 @@ GameObject:
   - component: {fileID: 233917847210369814}
   - component: {fileID: 1761441288635294009}
   - component: {fileID: 499693266}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.068
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31212,7 +31212,7 @@ GameObject:
   - component: {fileID: 527939921514888439}
   - component: {fileID: 3904233136910456409}
   - component: {fileID: 1199270889}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.026
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31294,7 +31294,7 @@ GameObject:
   - component: {fileID: 3369446445718182031}
   - component: {fileID: 9045917751993224416}
   - component: {fileID: 1580964367}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.013
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31551,7 +31551,7 @@ GameObject:
   - component: {fileID: 3029354852153058712}
   - component: {fileID: 8140162299820684534}
   - component: {fileID: 1545820089}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31665,7 +31665,7 @@ GameObject:
   - component: {fileID: 8839791285933527073}
   - component: {fileID: 2886626493662451035}
   - component: {fileID: 812893391}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.041
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31910,7 +31910,7 @@ GameObject:
   - component: {fileID: 4190959642823467176}
   - component: {fileID: 5677957892708515375}
   - component: {fileID: 2086927639}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.017
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31929,7 +31929,7 @@ GameObject:
   - component: {fileID: 6760884948052652004}
   - component: {fileID: 3137400311109043359}
   - component: {fileID: 347493595}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.023
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32594,7 +32594,7 @@ GameObject:
   - component: {fileID: 980060656603784155}
   - component: {fileID: 7843120080184912478}
   - component: {fileID: 1692993102}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32792,7 +32792,7 @@ GameObject:
   - component: {fileID: 813273726651317472}
   - component: {fileID: 2097171487935466715}
   - component: {fileID: 616664175}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33038,7 +33038,7 @@ GameObject:
   - component: {fileID: 224466660291519877}
   - component: {fileID: 4605817485189120972}
   - component: {fileID: 1975957311}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.061
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33065,7 +33065,7 @@ GameObject:
   - component: {fileID: 6948867610719611227}
   - component: {fileID: 2374395673558337505}
   - component: {fileID: 1165434751}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.063
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33084,7 +33084,7 @@ GameObject:
   - component: {fileID: 8093776100317308648}
   - component: {fileID: 1650780420136833270}
   - component: {fileID: 590301222}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.035
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33103,7 +33103,7 @@ GameObject:
   - component: {fileID: 1408703940371648166}
   - component: {fileID: 6630728695978072641}
   - component: {fileID: 1198951687}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33616,7 +33616,7 @@ GameObject:
   - component: {fileID: 6389720484520447531}
   - component: {fileID: 7949284628986181179}
   - component: {fileID: 945791103}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.022
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33674,7 +33674,7 @@ GameObject:
   - component: {fileID: 9211386785992605181}
   - component: {fileID: 8000178181430543370}
   - component: {fileID: 1898896317}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.044
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33693,7 +33693,7 @@ GameObject:
   - component: {fileID: 846304284102035378}
   - component: {fileID: 6172307244473390770}
   - component: {fileID: 1320413491}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.057
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33747,7 +33747,7 @@ GameObject:
   - component: {fileID: 2322928533811144083}
   - component: {fileID: 3537417508262712610}
   - component: {fileID: 99241481}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.084
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34008,7 +34008,7 @@ GameObject:
   - component: {fileID: 1013145280277895684}
   - component: {fileID: 4838932467181462083}
   - component: {fileID: 997618176}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34027,7 +34027,7 @@ GameObject:
   - component: {fileID: 5677222087838063362}
   - component: {fileID: 4049856417520822156}
   - component: {fileID: 2086204135}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.046
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34360,7 +34360,7 @@ GameObject:
   - component: {fileID: 3904940892039287738}
   - component: {fileID: 8064182467294874844}
   - component: {fileID: 6839736}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.036
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34379,7 +34379,7 @@ GameObject:
   - component: {fileID: 8008545162641831980}
   - component: {fileID: 1558987164040958839}
   - component: {fileID: 974917923}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.047
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34398,7 +34398,7 @@ GameObject:
   - component: {fileID: 7847102593168365183}
   - component: {fileID: 9201473460943156659}
   - component: {fileID: 1086606915}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.049
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34432,7 +34432,7 @@ GameObject:
   - component: {fileID: 3299732131332987262}
   - component: {fileID: 2152122143967009}
   - component: {fileID: 276411168}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.077
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34670,7 +34670,7 @@ GameObject:
   - component: {fileID: 1783241122334607965}
   - component: {fileID: 3105273410261748055}
   - component: {fileID: 621668244}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.052
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34753,7 +34753,7 @@ GameObject:
   - component: {fileID: 8162818331951235797}
   - component: {fileID: 5691558410330819960}
   - component: {fileID: 3585046}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.064
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34844,7 +34844,7 @@ GameObject:
   - component: {fileID: 7028232861886197665}
   - component: {fileID: 4711945589634182710}
   - component: {fileID: 1390478000}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.059
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34912,7 +34912,7 @@ GameObject:
   - component: {fileID: 4156398419705122578}
   - component: {fileID: 8531908680859151814}
   - component: {fileID: 1715595050}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.026
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35103,7 +35103,7 @@ GameObject:
   - component: {fileID: 4271638270895249321}
   - component: {fileID: 703636954171274386}
   - component: {fileID: 1656437893}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.058
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35259,7 +35259,7 @@ GameObject:
   - component: {fileID: 8853531669978551841}
   - component: {fileID: 6721362411916444215}
   - component: {fileID: 290776823}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.059
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35392,7 +35392,7 @@ GameObject:
   - component: {fileID: 8235690119485146031}
   - component: {fileID: 200886435144664111}
   - component: {fileID: 849921182}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.069
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35494,7 +35494,7 @@ GameObject:
   - component: {fileID: 4279375599301976714}
   - component: {fileID: 4804149091898362885}
   - component: {fileID: 1442660410}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.014
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35641,7 +35641,7 @@ GameObject:
   - component: {fileID: 2981306177831711382}
   - component: {fileID: 1319721661702082399}
   - component: {fileID: 1740044156}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.066
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35660,7 +35660,7 @@ GameObject:
   - component: {fileID: 4627971322002287486}
   - component: {fileID: 4552474564498740974}
   - component: {fileID: 1235351640}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.065
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35866,7 +35866,7 @@ GameObject:
   - component: {fileID: 6458397428297695076}
   - component: {fileID: 7094569624567899781}
   - component: {fileID: 531195624}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.005
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35901,7 +35901,7 @@ GameObject:
   - component: {fileID: 3313060148929754711}
   - component: {fileID: 3335314218082307573}
   - component: {fileID: 706802831}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.088
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36338,7 +36338,7 @@ GameObject:
   - component: {fileID: 2121871141326029108}
   - component: {fileID: 7871673462250643690}
   - component: {fileID: 1130040415}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.090
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36475,7 +36475,7 @@ GameObject:
   - component: {fileID: 7826297213116349244}
   - component: {fileID: 81524127943788487}
   - component: {fileID: 215351217}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.047
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36745,7 +36745,7 @@ GameObject:
   - component: {fileID: 4705511631387758809}
   - component: {fileID: 4729046160855095468}
   - component: {fileID: 1508701435}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36894,7 +36894,7 @@ GameObject:
   - component: {fileID: 5573319754899101980}
   - component: {fileID: 8628429664676838075}
   - component: {fileID: 940786581}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.055
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36913,7 +36913,7 @@ GameObject:
   - component: {fileID: 3628714747466120302}
   - component: {fileID: 3246938652872200877}
   - component: {fileID: 1555426353}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.006
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37026,7 +37026,7 @@ GameObject:
   - component: {fileID: 6004731955189782903}
   - component: {fileID: 7361890225098446604}
   - component: {fileID: 423116471}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37045,7 +37045,7 @@ GameObject:
   - component: {fileID: 8352388156823375945}
   - component: {fileID: 4417751219044937654}
   - component: {fileID: 1391432902}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.045
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37098,7 +37098,7 @@ GameObject:
   - component: {fileID: 7558432983104861428}
   - component: {fileID: 3850339398487074194}
   - component: {fileID: 1038887625}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.015
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37200,7 +37200,7 @@ GameObject:
   - component: {fileID: 848467446911560019}
   - component: {fileID: 7885633816415096984}
   - component: {fileID: 746216827}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.030
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37307,7 +37307,7 @@ GameObject:
   - component: {fileID: 9163965529808585473}
   - component: {fileID: 8266009073718002858}
   - component: {fileID: 1105377989}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.072
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37390,7 +37390,7 @@ GameObject:
   - component: {fileID: 7042119466343640609}
   - component: {fileID: 9162109325966765855}
   - component: {fileID: 1827873885}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.044
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37527,7 +37527,7 @@ GameObject:
   - component: {fileID: 3893145839950666871}
   - component: {fileID: 3501106528499897462}
   - component: {fileID: 1484047065}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37967,7 +37967,7 @@ GameObject:
   - component: {fileID: 3521780626756214060}
   - component: {fileID: 5028521964846151877}
   - component: {fileID: 282657715}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.040
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38078,7 +38078,7 @@ GameObject:
   - component: {fileID: 3736284180028661351}
   - component: {fileID: 3883567517758260607}
   - component: {fileID: 40100575}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.026
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38361,7 +38361,7 @@ GameObject:
   - component: {fileID: 388502018993653012}
   - component: {fileID: 3696114784373503873}
   - component: {fileID: 634998235}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.011
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38380,7 +38380,7 @@ GameObject:
   - component: {fileID: 4181974637395022658}
   - component: {fileID: 2531387517978386259}
   - component: {fileID: 1835558228}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.080
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38448,7 +38448,7 @@ GameObject:
   - component: {fileID: 3565078357541691758}
   - component: {fileID: 7321259742284322589}
   - component: {fileID: 1564830343}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.060
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38565,7 +38565,7 @@ GameObject:
   - component: {fileID: 8200340042380148969}
   - component: {fileID: 4651338933841319896}
   - component: {fileID: 1029803853}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.050
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38985,7 +38985,7 @@ GameObject:
   - component: {fileID: 4519266342272088134}
   - component: {fileID: 8502619275945090530}
   - component: {fileID: 1029728354}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.048
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39027,7 +39027,7 @@ GameObject:
   - component: {fileID: 3944056793794013642}
   - component: {fileID: 6805014527234009335}
   - component: {fileID: 66197259}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.013
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39054,7 +39054,7 @@ GameObject:
   - component: {fileID: 5689935919493577666}
   - component: {fileID: 2289096887176256490}
   - component: {fileID: 9640842}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.020
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39191,7 +39191,7 @@ GameObject:
   - component: {fileID: 3971621632900676250}
   - component: {fileID: 7299728344284646591}
   - component: {fileID: 1044147080}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.076
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39332,7 +39332,7 @@ GameObject:
   - component: {fileID: 7590565566176928772}
   - component: {fileID: 5247941827501741286}
   - component: {fileID: 164759655}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.011
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39366,7 +39366,7 @@ GameObject:
   - component: {fileID: 8658197526575356847}
   - component: {fileID: 204091545652322918}
   - component: {fileID: 1600950547}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.007
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39385,7 +39385,7 @@ GameObject:
   - component: {fileID: 938356222134863964}
   - component: {fileID: 7858782799837678502}
   - component: {fileID: 2009302265}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.029
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39680,7 +39680,7 @@ GameObject:
   - component: {fileID: 6096576089031981653}
   - component: {fileID: 2416109789797504242}
   - component: {fileID: 1721088461}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39937,7 +39937,7 @@ GameObject:
   - component: {fileID: 2075636460334835019}
   - component: {fileID: 3524487460029173524}
   - component: {fileID: 441428244}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.028
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39956,7 +39956,7 @@ GameObject:
   - component: {fileID: 6178387496887467131}
   - component: {fileID: 3966057158500999541}
   - component: {fileID: 2081196492}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.027
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39975,7 +39975,7 @@ GameObject:
   - component: {fileID: 6563111184125772264}
   - component: {fileID: 2717944732972452044}
   - component: {fileID: 670094616}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.008
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40062,7 +40062,7 @@ GameObject:
   - component: {fileID: 8606743606615690701}
   - component: {fileID: 230546134157586053}
   - component: {fileID: 1964656609}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.024
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40123,7 +40123,7 @@ GameObject:
   - component: {fileID: 5236775291895578134}
   - component: {fileID: 5991192852161072684}
   - component: {fileID: 1714436292}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.096
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40150,7 +40150,7 @@ GameObject:
   - component: {fileID: 5424787717451794670}
   - component: {fileID: 8896885722881065413}
   - component: {fileID: 1850236296}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.061
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40184,7 +40184,7 @@ GameObject:
   - component: {fileID: 9045356362159288325}
   - component: {fileID: 349329130449669605}
   - component: {fileID: 411828066}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.008
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40317,7 +40317,7 @@ GameObject:
   - component: {fileID: 7866068106845442006}
   - component: {fileID: 5722696134462235253}
   - component: {fileID: 1040134845}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.046
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40444,7 +40444,7 @@ GameObject:
   - component: {fileID: 3699900515113350469}
   - component: {fileID: 457236987885378791}
   - component: {fileID: 1980706556}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.038
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40463,7 +40463,7 @@ GameObject:
   - component: {fileID: 8885245424589384893}
   - component: {fileID: 3578825290856248580}
   - component: {fileID: 1663168093}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.030
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40603,7 +40603,7 @@ GameObject:
   - component: {fileID: 3058812544060349451}
   - component: {fileID: 2381224764986959510}
   - component: {fileID: 909988917}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.043
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40763,7 +40763,7 @@ GameObject:
   - component: {fileID: 5344327347567360542}
   - component: {fileID: 4343002776111647671}
   - component: {fileID: 2123897066}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.005
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41485,7 +41485,7 @@ GameObject:
   - component: {fileID: 5337309532970081853}
   - component: {fileID: 6407322656623071782}
   - component: {fileID: 61930967}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.094
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41504,7 +41504,7 @@ GameObject:
   - component: {fileID: 4299264736260440746}
   - component: {fileID: 8032484377373615581}
   - component: {fileID: 1712303271}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.005
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41701,7 +41701,7 @@ GameObject:
   - component: {fileID: 8620599540018460156}
   - component: {fileID: 6086223212006768381}
   - component: {fileID: 534379433}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.006
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41720,7 +41720,7 @@ GameObject:
   - component: {fileID: 6148735054604094992}
   - component: {fileID: 4772381676485864825}
   - component: {fileID: 1030091476}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.036
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41739,7 +41739,7 @@ GameObject:
   - component: {fileID: 251789857630953826}
   - component: {fileID: 5367386979580043369}
   - component: {fileID: 790097172}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.053
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41837,7 +41837,7 @@ GameObject:
   - component: {fileID: 688603251805265224}
   - component: {fileID: 2700728618067424843}
   - component: {fileID: 959342952}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42351,7 +42351,7 @@ GameObject:
   - component: {fileID: 3630142513928014901}
   - component: {fileID: 1765061485351575975}
   - component: {fileID: 728795525}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.032
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42457,7 +42457,7 @@ GameObject:
   - component: {fileID: 8813679525578107569}
   - component: {fileID: 6007826745902161604}
   - component: {fileID: 1233795124}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Light_Floor_01.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42476,7 +42476,7 @@ GameObject:
   - component: {fileID: 1399557914237035785}
   - component: {fileID: 2863463900600369704}
   - component: {fileID: 496909689}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.038
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42514,7 +42514,7 @@ GameObject:
   - component: {fileID: 8142018141058769}
   - component: {fileID: 6195440913036704684}
   - component: {fileID: 639908284}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.025
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42556,7 +42556,7 @@ GameObject:
   - component: {fileID: 4246976756038632433}
   - component: {fileID: 3341697978712760921}
   - component: {fileID: 715397923}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.041
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42655,7 +42655,7 @@ GameObject:
   - component: {fileID: 2654313307357568395}
   - component: {fileID: 1068563808114848941}
   - component: {fileID: 1337371819}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.034
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43190,7 +43190,7 @@ GameObject:
   - component: {fileID: 5620073138692250518}
   - component: {fileID: 6357423434822652625}
   - component: {fileID: 1326800045}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.057
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43282,7 +43282,7 @@ GameObject:
   - component: {fileID: 7352686042261390788}
   - component: {fileID: 79691611593398210}
   - component: {fileID: 750206182}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.005
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43411,7 +43411,7 @@ GameObject:
   - component: {fileID: 5874188732661688757}
   - component: {fileID: 4913641041529791930}
   - component: {fileID: 396975803}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.013
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43479,7 +43479,7 @@ GameObject:
   - component: {fileID: 7569920665700375091}
   - component: {fileID: 4509088298790980044}
   - component: {fileID: 1030224630}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.025
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43555,7 +43555,7 @@ GameObject:
   - component: {fileID: 6227709829356333198}
   - component: {fileID: 6466838946538203116}
   - component: {fileID: 1789795499}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.024
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44295,7 +44295,7 @@ GameObject:
   - component: {fileID: 9052236819697522182}
   - component: {fileID: 765971474577538959}
   - component: {fileID: 494640962}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.070
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44329,7 +44329,7 @@ GameObject:
   - component: {fileID: 4520167098523340836}
   - component: {fileID: 2394513623104549737}
   - component: {fileID: 686813856}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44617,7 +44617,7 @@ GameObject:
   - component: {fileID: 4592910650738114192}
   - component: {fileID: 5336823555884878267}
   - component: {fileID: 1456672930}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.031
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44678,7 +44678,7 @@ GameObject:
   - component: {fileID: 6480695540468094566}
   - component: {fileID: 2941512916724130222}
   - component: {fileID: 1484056946}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.037
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44720,7 +44720,7 @@ GameObject:
   - component: {fileID: 3759403981289340440}
   - component: {fileID: 5665545200375621562}
   - component: {fileID: 870550095}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.062
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44819,7 +44819,7 @@ GameObject:
   - component: {fileID: 3833402670727649091}
   - component: {fileID: 8895614491353094186}
   - component: {fileID: 476512411}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.029
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44846,7 +44846,7 @@ GameObject:
   - component: {fileID: 9211688222128131697}
   - component: {fileID: 2947317093553440267}
   - component: {fileID: 505504070}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.072
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45005,7 +45005,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TaskSpot
   id: eat
   label: Eat Breakfast
-  prompt: Brush teeth
+  prompt: Eat breakfast
   phase: 0
   firstDay: 1
   lastDay: 5
@@ -45072,7 +45072,7 @@ GameObject:
   - component: {fileID: 2577059225699953648}
   - component: {fileID: 5036682814066855038}
   - component: {fileID: 1065805868}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.010
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45099,7 +45099,7 @@ GameObject:
   - component: {fileID: 1864264804513154096}
   - component: {fileID: 7844136214873513352}
   - component: {fileID: 1615661558}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.078
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45168,7 +45168,7 @@ GameObject:
   - component: {fileID: 4109341517961467062}
   - component: {fileID: 3950670403780536816}
   - component: {fileID: 1735671501}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.050
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45346,7 +45346,7 @@ GameObject:
   - component: {fileID: 6462444542731287059}
   - component: {fileID: 3772386898384857134}
   - component: {fileID: 590261012}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.041
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45414,7 +45414,7 @@ GameObject:
   - component: {fileID: 7793280679178795235}
   - component: {fileID: 1070164892140966712}
   - component: {fileID: 1748272877}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.019
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45683,7 +45683,7 @@ GameObject:
   - component: {fileID: 1598327219769865972}
   - component: {fileID: 5391011717445734366}
   - component: {fileID: 1952727601}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.093
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45736,7 +45736,7 @@ GameObject:
   - component: {fileID: 4233784954473966259}
   - component: {fileID: 477052827219028944}
   - component: {fileID: 471952888}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.074
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45820,7 +45820,7 @@ GameObject:
   - component: {fileID: 4325586669590514490}
   - component: {fileID: 6876867442812379458}
   - component: {fileID: 1134314242}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.073
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46105,7 +46105,7 @@ GameObject:
   - component: {fileID: 665438347236000800}
   - component: {fileID: 3586050279823287113}
   - component: {fileID: 1443529412}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.040
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46124,7 +46124,7 @@ GameObject:
   - component: {fileID: 3616390818344909707}
   - component: {fileID: 2910617274135015877}
   - component: {fileID: 450557029}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.037
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46404,7 +46404,7 @@ GameObject:
   - component: {fileID: 5916584989924658470}
   - component: {fileID: 257025872105647683}
   - component: {fileID: 1835579516}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.064
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46593,7 +46593,7 @@ GameObject:
   - component: {fileID: 8882148510157111020}
   - component: {fileID: 2706150995558581607}
   - component: {fileID: 1142279976}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.035
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46742,7 +46742,7 @@ GameObject:
   - component: {fileID: 4083992953676809442}
   - component: {fileID: 3574388033107281701}
   - component: {fileID: 2134228492}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.086
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47083,7 +47083,7 @@ GameObject:
   - component: {fileID: 477681566843605281}
   - component: {fileID: 4728452393073546954}
   - component: {fileID: 1143782246}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.063
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47102,7 +47102,7 @@ GameObject:
   - component: {fileID: 3400624661388717051}
   - component: {fileID: 1619257558696469291}
   - component: {fileID: 1354214099}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.032
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47242,7 +47242,7 @@ GameObject:
   - component: {fileID: 8920538311893003322}
   - component: {fileID: 5215457797437184473}
   - component: {fileID: 360205115}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.089
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47261,7 +47261,7 @@ GameObject:
   - component: {fileID: 8086762579958219273}
   - component: {fileID: 9187305985567987100}
   - component: {fileID: 1038972804}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.024
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47288,7 +47288,7 @@ GameObject:
   - component: {fileID: 3334402963578071145}
   - component: {fileID: 4231858931696875492}
   - component: {fileID: 12973306}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.011
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47307,7 +47307,7 @@ GameObject:
   - component: {fileID: 5790246174338832762}
   - component: {fileID: 6361922026139633372}
   - component: {fileID: 1522161676}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.048
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47717,7 +47717,7 @@ GameObject:
   - component: {fileID: 6676831398109532831}
   - component: {fileID: 1353820372110704488}
   - component: {fileID: 1862169080}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.016
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47785,7 +47785,7 @@ GameObject:
   - component: {fileID: 276114394882601421}
   - component: {fileID: 6190640867147646039}
   - component: {fileID: 1497068585}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.016
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -47990,7 +47990,7 @@ GameObject:
   - component: {fileID: 5777012679608050733}
   - component: {fileID: 1252753456903119904}
   - component: {fileID: 122290080}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.028
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48123,7 +48123,7 @@ GameObject:
   - component: {fileID: 5835784086941781261}
   - component: {fileID: 1523054042937542890}
   - component: {fileID: 432346894}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.030
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48367,7 +48367,7 @@ GameObject:
   - component: {fileID: 8457718293322478571}
   - component: {fileID: 5887098932297238283}
   - component: {fileID: 1765185076}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.020
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48386,7 +48386,7 @@ GameObject:
   - component: {fileID: 1712635206506338697}
   - component: {fileID: 993530030160464841}
   - component: {fileID: 281292124}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.033
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48524,7 +48524,7 @@ GameObject:
   - component: {fileID: 4308808714792794683}
   - component: {fileID: 7558063553108597685}
   - component: {fileID: 2075635946}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.008
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48734,7 +48734,7 @@ GameObject:
   - component: {fileID: 4636951329601514815}
   - component: {fileID: 6046580706966650548}
   - component: {fileID: 1300792032}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48802,7 +48802,7 @@ GameObject:
   - component: {fileID: 8226371171613025752}
   - component: {fileID: 5770218488308477610}
   - component: {fileID: 911983710}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.018
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48870,7 +48870,7 @@ GameObject:
   - component: {fileID: 6960079920707996755}
   - component: {fileID: 7696330152693383509}
   - component: {fileID: 1477445404}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.065
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48981,7 +48981,7 @@ GameObject:
   - component: {fileID: 709785323110989988}
   - component: {fileID: 3392636578814028418}
   - component: {fileID: 513714016}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49519,7 +49519,7 @@ GameObject:
   - component: {fileID: 3195106684567103669}
   - component: {fileID: 8416146262411898823}
   - component: {fileID: 486909214}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.033
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49538,7 +49538,7 @@ GameObject:
   - component: {fileID: 8861901927223642376}
   - component: {fileID: 1125767704587699224}
   - component: {fileID: 1600541008}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.010
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -49783,7 +49783,7 @@ GameObject:
   - component: {fileID: 639569779144080876}
   - component: {fileID: 6417119438356173446}
   - component: {fileID: 1679253257}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.087
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50017,7 +50017,7 @@ GameObject:
   - component: {fileID: 2972997729301180754}
   - component: {fileID: 1274991435552411052}
   - component: {fileID: 678838857}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.052
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50108,7 +50108,7 @@ GameObject:
   - component: {fileID: 3929176044417448400}
   - component: {fileID: 818512309511288570}
   - component: {fileID: 685393803}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.029
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50157,7 +50157,7 @@ GameObject:
   - component: {fileID: 4857120421788634672}
   - component: {fileID: 5842539970049807049}
   - component: {fileID: 142015991}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.069
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50310,7 +50310,7 @@ GameObject:
   - component: {fileID: 2882478284700126431}
   - component: {fileID: 3859144273625168365}
   - component: {fileID: 178503439}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.015
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50516,7 +50516,7 @@ GameObject:
   - component: {fileID: 5717677436619908417}
   - component: {fileID: 3300553529153484308}
   - component: {fileID: 1942154789}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.019
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50705,7 +50705,7 @@ GameObject:
   - component: {fileID: 4959421892249009667}
   - component: {fileID: 4959863576625161332}
   - component: {fileID: 1281219208}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.064
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50739,7 +50739,7 @@ GameObject:
   - component: {fileID: 6502660569573864381}
   - component: {fileID: 5176029103063777277}
   - component: {fileID: 146305162}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.051
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50758,7 +50758,7 @@ GameObject:
   - component: {fileID: 8483615925214146526}
   - component: {fileID: 4696061504112411050}
   - component: {fileID: 953225008}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.057
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50989,7 +50989,7 @@ GameObject:
   - component: {fileID: 5798662142259138822}
   - component: {fileID: 8614867279541322470}
   - component: {fileID: 172673264}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.039
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51062,7 +51062,7 @@ GameObject:
   - component: {fileID: 9110463332278472174}
   - component: {fileID: 6829660305862675353}
   - component: {fileID: 273731135}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.077
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51081,7 +51081,7 @@ GameObject:
   - component: {fileID: 6430136844778769554}
   - component: {fileID: 2185010833319327280}
   - component: {fileID: 1246700204}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.056
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51100,7 +51100,7 @@ GameObject:
   - component: {fileID: 217919401571514995}
   - component: {fileID: 6151082830200233829}
   - component: {fileID: 204446553}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.047
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51119,7 +51119,7 @@ GameObject:
   - component: {fileID: 5589794335171877632}
   - component: {fileID: 8171376695416053121}
   - component: {fileID: 1475137402}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51638,7 +51638,7 @@ GameObject:
   - component: {fileID: 1666550444961143120}
   - component: {fileID: 8972254732948145928}
   - component: {fileID: 1597889012}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.007
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51721,7 +51721,7 @@ GameObject:
   - component: {fileID: 205187844362397473}
   - component: {fileID: 8723739494938318874}
   - component: {fileID: 2135109186}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.018
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51902,7 +51902,7 @@ GameObject:
   - component: {fileID: 7603297146580626896}
   - component: {fileID: 8866074340389189820}
   - component: {fileID: 808768815}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.008
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52149,7 +52149,7 @@ GameObject:
   - component: {fileID: 7283684601377789260}
   - component: {fileID: 1135813099799848917}
   - component: {fileID: 1199652641}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.091
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52168,7 +52168,7 @@ GameObject:
   - component: {fileID: 6240399993470776862}
   - component: {fileID: 2448416391021744915}
   - component: {fileID: 415529340}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.036
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52260,7 +52260,7 @@ GameObject:
   - component: {fileID: 6020155530793753189}
   - component: {fileID: 8547625092095955182}
   - component: {fileID: 963786430}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.056
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52613,7 +52613,7 @@ GameObject:
   - component: {fileID: 5379498391825961671}
   - component: {fileID: 2666478401688021974}
   - component: {fileID: 374681887}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.053
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52704,7 +52704,7 @@ GameObject:
   - component: {fileID: 202756433034469362}
   - component: {fileID: 7656328571538413596}
   - component: {fileID: 137859521}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.058
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52787,7 +52787,7 @@ GameObject:
   - component: {fileID: 305159800513678315}
   - component: {fileID: 5181174074728884951}
   - component: {fileID: 1533801087}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.060
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52806,7 +52806,7 @@ GameObject:
   - component: {fileID: 4714056927925654258}
   - component: {fileID: 857035785971670068}
   - component: {fileID: 1772584112}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_06.009
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52874,7 +52874,7 @@ GameObject:
   - component: {fileID: 7369487066387683905}
   - component: {fileID: 5615960126856570395}
   - component: {fileID: 1400474159}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.006
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52893,7 +52893,7 @@ GameObject:
   - component: {fileID: 5217997810195498547}
   - component: {fileID: 4780791917888145385}
   - component: {fileID: 1428909946}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.074
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52943,7 +52943,7 @@ GameObject:
   - component: {fileID: 9207824887461975684}
   - component: {fileID: 1695117247847664491}
   - component: {fileID: 255012855}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.005
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53364,7 +53364,7 @@ GameObject:
   - component: {fileID: 1888246790412925049}
   - component: {fileID: 8344718431960533738}
   - component: {fileID: 26000044}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.021
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53383,7 +53383,7 @@ GameObject:
   - component: {fileID: 6952651865882588186}
   - component: {fileID: 4800728717542414242}
   - component: {fileID: 966637481}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.095
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53486,7 +53486,7 @@ GameObject:
   - component: {fileID: 7137146345350335028}
   - component: {fileID: 9129223176811340196}
   - component: {fileID: 81913251}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.017
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53648,7 +53648,7 @@ GameObject:
   - component: {fileID: 3242873107296622209}
   - component: {fileID: 4983745014094024794}
   - component: {fileID: 693944728}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.070
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53899,7 +53899,7 @@ GameObject:
   - component: {fileID: 3055558315563108234}
   - component: {fileID: 6412248221025897159}
   - component: {fileID: 101727804}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.078
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54018,7 +54018,7 @@ GameObject:
   - component: {fileID: 8017586573302638214}
   - component: {fileID: 6198317964251486933}
   - component: {fileID: 768667365}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.040
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54135,7 +54135,7 @@ GameObject:
   - component: {fileID: 4232915646569277953}
   - component: {fileID: 1664388146417885783}
   - component: {fileID: 673829772}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.067
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54162,7 +54162,7 @@ GameObject:
   - component: {fileID: 5422709789790162815}
   - component: {fileID: 5013642578242824699}
   - component: {fileID: 1717932563}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.063
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54189,7 +54189,7 @@ GameObject:
   - component: {fileID: 158769007262406301}
   - component: {fileID: 1723468420389701312}
   - component: {fileID: 1916007244}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54484,7 +54484,7 @@ GameObject:
   - component: {fileID: 3196777270458546653}
   - component: {fileID: 436187143748658580}
   - component: {fileID: 392732990}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.037
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54503,7 +54503,7 @@ GameObject:
   - component: {fileID: 5176827320977579897}
   - component: {fileID: 1199662133972744971}
   - component: {fileID: 1499452795}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54522,7 +54522,7 @@ GameObject:
   - component: {fileID: 8362607698565756151}
   - component: {fileID: 7611462707014469400}
   - component: {fileID: 1201839011}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.048
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54633,7 +54633,7 @@ GameObject:
   - component: {fileID: 1142246828665095421}
   - component: {fileID: 7198890538006847899}
   - component: {fileID: 164427339}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.082
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54652,7 +54652,7 @@ GameObject:
   - component: {fileID: 2015381217754342586}
   - component: {fileID: 1192953616055886660}
   - component: {fileID: 446124981}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.044
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54764,7 +54764,7 @@ Transform:
   m_GameObject: {fileID: 6667671661225182574}
   serializedVersion: 2
   m_LocalRotation: {x: -6.1232336e-17, y: 1, z: 6.1232336e-17, w: -0.0000000754979}
-  m_LocalPosition: {x: -3.425, y: 0.9, z: -4.8599997}
+  m_LocalPosition: {x: -3.425, y: 0.784, z: -4.8599997}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -54869,7 +54869,7 @@ GameObject:
   - component: {fileID: 8303864255403080928}
   - component: {fileID: 979343261976521828}
   - component: {fileID: 1846192044}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.080
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55047,7 +55047,7 @@ GameObject:
   - component: {fileID: 707811485692090276}
   - component: {fileID: 5762415495411518632}
   - component: {fileID: 1831889805}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.034
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55198,7 +55198,7 @@ GameObject:
   - component: {fileID: 1497997310597961943}
   - component: {fileID: 2107277232446992900}
   - component: {fileID: 624421696}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.023
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55349,7 +55349,7 @@ GameObject:
   - component: {fileID: 2010543902400056078}
   - component: {fileID: 3668572452970779788}
   - component: {fileID: 729939738}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.055
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55368,7 +55368,7 @@ GameObject:
   - component: {fileID: 8119660779131443763}
   - component: {fileID: 4016680206797177954}
   - component: {fileID: 1814484316}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.062
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55402,7 +55402,7 @@ GameObject:
   - component: {fileID: 7204386534813667649}
   - component: {fileID: 232939711350137790}
   - component: {fileID: 529476006}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.054
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55550,7 +55550,7 @@ GameObject:
   - component: {fileID: 6532204799840983400}
   - component: {fileID: 7917267108999398362}
   - component: {fileID: 1246215320}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.097
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55653,7 +55653,7 @@ GameObject:
   - component: {fileID: 2228643656739894297}
   - component: {fileID: 9216309382515900376}
   - component: {fileID: 675504942}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.085
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55786,7 +55786,7 @@ GameObject:
   - component: {fileID: 1782722942439804255}
   - component: {fileID: 5779123615043123102}
   - component: {fileID: 1048068253}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.007
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55805,7 +55805,7 @@ GameObject:
   - component: {fileID: 1746462474425527356}
   - component: {fileID: 2537263219070347374}
   - component: {fileID: 173773589}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.051
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55923,7 +55923,7 @@ GameObject:
   - component: {fileID: 621741593142665276}
   - component: {fileID: 15630755356512473}
   - component: {fileID: 918074512}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.062
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56071,7 +56071,7 @@ GameObject:
   - component: {fileID: 4991970857248939816}
   - component: {fileID: 9120395611416574529}
   - component: {fileID: 176063258}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.027
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56218,7 +56218,7 @@ GameObject:
   - component: {fileID: 3421697000596442789}
   - component: {fileID: 9138738229852109929}
   - component: {fileID: 178396503}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.071
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56237,7 +56237,7 @@ GameObject:
   - component: {fileID: 6295320342317707642}
   - component: {fileID: 7913656187968673903}
   - component: {fileID: 1787991689}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.043
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56271,7 +56271,7 @@ GameObject:
   - component: {fileID: 3615560292941449793}
   - component: {fileID: 1718424087892434962}
   - component: {fileID: 1034586963}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Struct_Floor_10.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56405,7 +56405,7 @@ GameObject:
   - component: {fileID: 1929000731544436534}
   - component: {fileID: 4212157833147291958}
   - component: {fileID: 2006655070}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.049
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56439,7 +56439,7 @@ GameObject:
   - component: {fileID: 4641544874140224241}
   - component: {fileID: 3561910172133062697}
   - component: {fileID: 848640232}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.028
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56723,7 +56723,7 @@ GameObject:
   - component: {fileID: 2088505389645046045}
   - component: {fileID: 2525320505505768462}
   - component: {fileID: 346813454}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.075
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56742,7 +56742,7 @@ GameObject:
   - component: {fileID: 6321798908342638148}
   - component: {fileID: 6573055552977796223}
   - component: {fileID: 1898936321}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.056
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56776,7 +56776,7 @@ GameObject:
   - component: {fileID: 820468709943502077}
   - component: {fileID: 4809617957802385685}
   - component: {fileID: 2099767732}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.022
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56795,7 +56795,7 @@ GameObject:
   - component: {fileID: 6039549959555268477}
   - component: {fileID: 5865189835317092929}
   - component: {fileID: 1744864181}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.079
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56886,7 +56886,7 @@ GameObject:
   - component: {fileID: 6880521617382655624}
   - component: {fileID: 1967122009875717643}
   - component: {fileID: 983932523}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.081
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56905,7 +56905,7 @@ GameObject:
   - component: {fileID: 3576811917728349828}
   - component: {fileID: 5246444623643800389}
   - component: {fileID: 1369192802}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.061
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57211,7 +57211,7 @@ GameObject:
   - component: {fileID: 7420191305532571763}
   - component: {fileID: 2197241911862855357}
   - component: {fileID: 662854353}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.071
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57280,7 +57280,7 @@ GameObject:
   - component: {fileID: 3894418170799368864}
   - component: {fileID: 5374168797854281141}
   - component: {fileID: 1663774}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankOak_01.053
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57299,7 +57299,7 @@ GameObject:
   - component: {fileID: 4755790746261979425}
   - component: {fileID: 537162511316476959}
   - component: {fileID: 654553747}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_ParquetOak_01.098
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57375,7 +57375,7 @@ GameObject:
   - component: {fileID: 3179164696499308427}
   - component: {fileID: 435174568841016610}
   - component: {fileID: 1941389335}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SM_LPI_Floor_PlankLight_01.060
   m_TagString: Untagged
   m_Icon: {fileID: 0}
