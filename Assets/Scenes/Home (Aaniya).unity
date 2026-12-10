@@ -12089,6 +12089,7 @@ GameObject:
   - component: {fileID: 1272242332}
   - component: {fileID: 1272242331}
   - component: {fileID: 1272242334}
+  - component: {fileID: 1272242335}
   m_Layer: 0
   m_Name: Phone
   m_TagString: Untagged
@@ -12121,7 +12122,19 @@ MonoBehaviour:
   eventOnlyOnDay: 5
   onComplete:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1272242334}
+        m_TargetAssemblyTypeName: PhoneCall, Assembly-CSharp
+        m_MethodName: Begin
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!65 &1272242332
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12173,13 +12186,31 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhoneCall
   dialTone: {fileID: 0}
-  playerClip: {fileID: 0}
+  playerClip: {fileID: 8300000, guid: 7363a2f28449d449d8206cce08fc94a5, type: 3}
   friendClip: {fileID: 0}
   playerLine: Is the offer for the trip still open?
   friendLine: 
   endHold: 4
   endText: 
   loadSceneAfter: 
+--- !u!114 &1272242335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1272242330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c2dd170375b449196d203700d620d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoryVisibility
+  target: {fileID: 1272242330}
+  fromDay: 5
+  toDay: 5
+  when: 2
+  showWhenDone: 
+  hideWhenDone: d5_call
 --- !u!1 &1272632638
 GameObject:
   m_ObjectHideFlags: 0
