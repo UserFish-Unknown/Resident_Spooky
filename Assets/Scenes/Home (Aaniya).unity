@@ -18178,7 +18178,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HingeDoor
   openAngle: -90
   speed: 120
-  testKey: 97
+  testKey: 102
 --- !u!114 &1786393765
 MonoBehaviour:
   m_ObjectHideFlags: 0
