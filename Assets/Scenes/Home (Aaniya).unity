@@ -7393,7 +7393,11 @@ MonoBehaviour:
   lyingView: {fileID: 753408301}
   arrivalPoint: {fileID: 2095702472}
   faceTarget: {fileID: 0}
-  wakeVoices: []
+  wakeVoices:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 8300000, guid: e83f9a87581034db380596837a92e0a9, type: 3}
+  - {fileID: 0}
   snoreClip: {fileID: 0}
   shatterClip: {fileID: 8300000, guid: 20bf9222a15954a53b852e33ad7f4ab6, type: 3}
   soundPosition: {fileID: 1283832343}
