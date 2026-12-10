@@ -7393,7 +7393,11 @@ MonoBehaviour:
   lyingView: {fileID: 753408301}
   arrivalPoint: {fileID: 2095702472}
   faceTarget: {fileID: 0}
-  wakeVoices: []
+  wakeVoices:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 8300000, guid: e83f9a87581034db380596837a92e0a9, type: 3}
+  - {fileID: 0}
   snoreClip: {fileID: 0}
   shatterClip: {fileID: 8300000, guid: 20bf9222a15954a53b852e33ad7f4ab6, type: 3}
   soundPosition: {fileID: 1283832343}
@@ -9029,6 +9033,7 @@ GameObject:
   m_Component:
   - component: {fileID: 931913375}
   - component: {fileID: 931913374}
+  - component: {fileID: 931913376}
   m_Layer: 0
   m_Name: TrashBag Hall
   m_TagString: Untagged
@@ -9074,6 +9079,32 @@ Transform:
   - {fileID: 1071373209}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &931913376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 931913373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90d72d3dd4ff24b6aac94ce075631ccd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TaskSpot
+  id: trash
+  label: Take out the trash
+  prompt: Take out the trash
+  phase: 0
+  firstDay: 3
+  lastDay: 3
+  required: 0
+  order: 0
+  holdSeconds: 0
+  sound: {fileID: 0}
+  eventOnlyOnDay: 0
+  onComplete:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &936745959
 GameObject:
   m_ObjectHideFlags: 0
@@ -59828,7 +59859,7 @@ MonoBehaviour:
   id: dinner
   label: Eat dinner
   prompt: Eat dinner
-  phase: 0
+  phase: 1
   firstDay: 2
   lastDay: 3
   required: 1
