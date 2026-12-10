@@ -1,11 +1,13 @@
 using UnityEngine;
 using TMPro;
+using System.Threading;
 
 public class CheckStreetEvent : MonoBehaviour
 {
     [SerializeField] private BossPhoneDialogue bossPhoneDialogue;
     [SerializeField] private CreepyPhoneCall creepyPhoneCall;
     [SerializeField] private FriendPhoneCall friendPhoneCall;
+    [SerializeField] private ChildDialogue childDialogue;
 
     public Rigidbody player;
     public bool takeOutTrash = false;
@@ -113,6 +115,18 @@ public class CheckStreetEvent : MonoBehaviour
                 shadow.transform.position = new Vector3(21.5f, 1.6f, -5.8f);
             else if (player.transform.localPosition.x > 130)
                 shadow.transform.position = new Vector3(53.9f, 1.6f, 26.3f);            
+        }
+
+        if (GameManager.SceneCounter == 20 && childDialogue.ConvoFinished == false)
+        {
+            shadow.gameObject.SetActive(true);
+            shadow.GetComponent<CapsuleCollider>().radius = 0.5f;
+            shadow.transform.position = new Vector3(42f, 1.6f, 2.54f);
+            barrierParent.transform.GetChild(6).gameObject.SetActive(true);
+        } else if (GameManager.SceneCounter == 20 && childDialogue.ConvoFinished == true)
+        {
+            barrierParent.transform.GetChild(6).gameObject.SetActive(false);
+            shadow.gameObject.SetActive(false);
         }
     }
 }
