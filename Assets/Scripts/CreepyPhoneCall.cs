@@ -5,6 +5,7 @@ public class CreepyPhoneCall : MonoBehaviour, IInteractable
 {
     public TextMeshProUGUI dialogueText;
     public bool creepyConvoStarted = false;
+    public AudioSource creepyCall;
 
     // Update is called once per frame
     void Update()
@@ -19,7 +20,7 @@ public class CreepyPhoneCall : MonoBehaviour, IInteractable
     {
         if (GameManager.SceneCounter == 8 && creepyConvoStarted == false){
             creepyConvoStarted = true;
-            // play creepy audio
+            creepyCall.Play();
             return;
         }
     }

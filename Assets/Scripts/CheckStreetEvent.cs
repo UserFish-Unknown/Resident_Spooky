@@ -107,10 +107,11 @@ public class CheckStreetEvent : MonoBehaviour
         if (GameManager.SceneCounter == 18)
         {
             shadow.gameObject.SetActive(true);
+            shadow.GetComponent<BoxCollider>().enabled = true;
             if (player.transform.localPosition.x > 14 && player.transform.localPosition.x < 40)
                 shadow.transform.position = new Vector3(-36.5f, 1.6f, 29.5f);
             else if (player.transform.localPosition.x > 40 && player.transform.localPosition.x < 68)
-                shadow.transform.position = new Vector3(5.85f, 1.6f, 31.15f);
+                shadow.transform.position = new Vector3(7.57f, 1.6f, 31.83f);
             else if (player.transform.localPosition.x > 68 && player.transform.localPosition.x < 130)
                 shadow.transform.position = new Vector3(21.5f, 1.6f, -5.8f);
             else if (player.transform.localPosition.x > 130)
@@ -120,7 +121,7 @@ public class CheckStreetEvent : MonoBehaviour
         if (GameManager.SceneCounter == 20 && childDialogue.ConvoFinished == false)
         {
             shadow.gameObject.SetActive(true);
-            shadow.GetComponent<CapsuleCollider>().radius = 0.5f;
+            shadow.GetComponent<BoxCollider>().enabled = false;
             shadow.transform.position = new Vector3(42f, 1.6f, 2.54f);
             barrierParent.transform.GetChild(6).gameObject.SetActive(true);
         } else if (GameManager.SceneCounter == 20 && childDialogue.ConvoFinished == true)

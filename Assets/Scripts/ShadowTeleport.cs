@@ -17,11 +17,12 @@ public class ShadowTeleport : MonoBehaviour
         }
     }
 
-    void OnTriggerEnter(Collider other)
+    void OnTriggerEnter(Collider collider)
     {
-        if (other.attachedRigidbody == player)
+        if (collider.attachedRigidbody == player)
         {
             playerManage.GetComponent<PlayerMovement>().enabled = false;
+            playerManage.GetComponent<PlayerMovement>().footsteps.Stop();
             player.transform.localPosition = new Vector3(60.1f, 1.127943f, -92.32431f);
             dialogueText.gameObject.SetActive(false);
         }
